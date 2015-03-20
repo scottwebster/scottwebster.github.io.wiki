@@ -34,7 +34,7 @@ Once you've setup Jekyll (above), to build and preview the site locally, do the 
 2. Change into your website directory e.g.
 
     ```shell
-    cd ~/Scott\ Webster\ Mountaineering\scottwebster.co.uk
+    cd ~/Scott\ Webster\ Mountaineering/scottwebster.co.uk
     ```
 
 3. Launch Jekyll to build and automatically refresh and serve your site:
