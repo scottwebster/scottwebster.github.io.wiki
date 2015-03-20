@@ -40,7 +40,7 @@ Once you've setup Jekyll (above), to build and preview the site locally, do the 
 3. Launch Jekyll to build and automatically refresh and serve your site:
 
     ```shell
-    jekyll serve --watch
+    jekyll serve --config _config.yml,_config-dev.yml --watch
     ```
 
 4. Browse to [http://localhost:4000](http://localhost:4000) to preview your site.
