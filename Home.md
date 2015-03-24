@@ -45,3 +45,11 @@ Once you've setup Jekyll (above), to build and preview the site locally, do the 
 
 4. Browse to [http://localhost:4000](http://localhost:4000) to preview your site.
 5. When you're finished, simply use `Ctrl + C` in Terminal to quit Jekyll.
+
+## Create new posts ##
+
+1. Copy the post template file `YYYY-MM-DD-blog-post-template.md` from the `_templates` folder to the `_posts` folder.
+2. Rename it to something appropriate e.g. `2015-03-01-first-ascent-of-everest-by-canoe.md`
+3. Edit the **topmatter* (i.e. the stuff in between the two lines of `---`). Remember to check all the fields. The `categories` field should be a single item such as `blog` or `antarctica` etc.
+4. Edit the body content. The template contains a quick reference guide of the most commonly used Markdown elements. You'll want to delete this dummy content before saving.
+5. Save, Commit, and Push
